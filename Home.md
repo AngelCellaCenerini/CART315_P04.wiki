@@ -1,5 +1,8 @@
 CART315 Wiki - Angel CC
 # Prototype 04 | Iterative Prototype
+
+## - Still working on a few things pls wait a day or 2 if you can :') -
+
 ## Questions for Playtesters
 * Would you have appreciated more instructions?
 * How did you find the UI? Anything particularly annoying/odd-looking?
