@@ -19,3 +19,8 @@ Elaborating Prototype 3 by focusing and developing even further:
 * exaggeration of previous narrative/concept
 
 ## Playtesting - Conclusions
+Among different interesting suggestions from playtesters, a few points seemed consistent in the feedback received:
+* the overall timing of various mechanics was a bit fast-paced and didn't allow the player to enjoy each feature properly, often missing almost completely the game's target due to other distractions.
+* many people were confused by the different environments and how they were connected, as well as how to move back and forth between them
+* Surprisingly, people enjoyed the acoustics applied, many finding it not overwhelming, going as far as suggesting additional sound to the experience
+* the players were mostly curious about the concept but hindered by a confusing UI and a lack of clear instructions.
