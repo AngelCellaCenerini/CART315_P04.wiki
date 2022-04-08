@@ -24,3 +24,5 @@ Among different interesting suggestions from playtesters, a few points seemed co
 * many people were confused by the different environments and how they were connected, as well as how to move back and forth between them
 * Surprisingly, people enjoyed the acoustics applied, many finding it not overwhelming, going as far as suggesting additional sound to the experience
 * the players were mostly curious about the concept but hindered by a confusing UI and a lack of clear instructions.
+
+The final version of the game has addressed these issues as best as possible, as well as added a few decorative props to the scenes and more comprehensive game mechanics.
